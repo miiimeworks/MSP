@@ -1,6 +1,6 @@
 # MIIIME Snippet Picker (MSP™)
 
-MIIIMESnippetPicker · 미메스니펫피커<br>
+MIIIMEPicker · 미메피커 · ミメピッカー<br>
 
 ![OS](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&style=flat-square)
 [![Language](https://img.shields.io/badge/Language-AutoIt-orange?logo=autoit&style=flat-square)](https://www.autoitscript.com/site/)
