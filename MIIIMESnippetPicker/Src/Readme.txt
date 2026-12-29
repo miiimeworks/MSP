@@ -72,9 +72,9 @@ Data=item1|item2|item3 :
 ========================================================================
 
   MIIIMESnippetPicker/
-    ├─ MIIIMESnippetPicker.exe   # Executable / 실행 파일
-    └─ MIIIMESnippetPicker.ini   	# Configuration / 설정 파일
-
+    	├─ MIIIMESnippetPicker.exe   	# Executable / 실행 파일
+    	└─ MIIIMESnippetPicker.ini   	# Configuration / 설정 파일
+	└─ Set/                       		# Original.ini (optional) / 원본 설정 파일 (선택)
 ______________________________________________________________________________________________________________________
 
 This program was created with AutoIt. Some antivirus programs may incorrectly detect it as a virus.

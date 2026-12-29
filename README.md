@@ -84,7 +84,8 @@ Data=A|B|C|D
 ```text
 MIIIMESnippetPicker/
   ├─ MIIIMESnippetPicker.exe   # Executable / 실행 파일
-  └─ MIIIMESnippetPicker.ini   # Configuration / 설정 파일
+  ├─MIIIMESnippetPicker.ini    # Configuration / 설정 파일
+  └─ Set/                      # Original.ini (optional) / 원본 설정 파일 (선택)
 ```
 
 ---
